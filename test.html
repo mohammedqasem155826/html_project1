@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مثال لمشروع HTML حول السيارات.">
+    <meta name="author" content="اسمك هنا">
+    <link rel="icon" href="logo.png.jpg">
+    
+    <title>MB Cars</title>
+    <style>
+        body {
+            background-image: url('carbg.png');
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
+            color: rgb(252, 249, 249);
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif; /* الخط الافتراضي */
+        }
+
+        h1, h2 {
+            text-align: right;
+            margin: 0;
+            padding: 0 20px;
+            display: inline-block;
+            vertical-align: middle;
+            font-family: 'Courier New', Courier, monospace; /* تغيير نوع الخط */
+            color: #d7900d; /* لون ذهبي */
+        }
+
+        .container {
+            padding: 20px;
+            border-radius: 10px;
+            background-color: rgba(0, 0, 0, 0.7);
+        }
+
+        h3, h4, h5, h6 {
+            color: #d7900d; /* لون ذهبي */
+        }
+
+        a {
+            color: #e5e9e5; /* لون أخضر */
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+
+        a:hover {
+            background-color: rgba(215, 144, 13, 0.5);
+            padding: 5px;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #333;
+            color: #f5f5f5;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        .social-icons {
+            margin-top: 10px;
+        }
+
+        .social-icons img {
+            width: 30px;
+            margin: 0 5px;
+            vertical-align: middle;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid #d7900d; /* حدود ذهبية */
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #d7900d; /* خلفية ذهبية للعناوين */
+            color: #fff; /* نص أبيض */
+        }
+
+        img {
+            margin: 10px;
+            border-radius: 10px;
+        }
+
+        .brand-icons {
+            text-align: left;
+            padding: 10px 0;
+            background-color: rgba(0, 0, 0, 0.8);
+            border-bottom: 2px solid #d7900d; /* خط سفلي ذهبي */
+            height: 100px;
+            position: relative;
+        }
+
+        .brand-icons img {
+            width: 80px;
+            height: auto;
+            margin: 0 15px;
+            vertical-align: middle;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .brand-icons img:hover {
+            transform: scale(1.2);
+            box-shadow: 0 4px 15px rgba(255, 255, 255, 0.5);
+        }
+
+        .header-content {
+            display: inline-block;
+            vertical-align: middle;
+            float: right;
+            margin-right: 20px;
+            color: #fff;
+            font-size: 24px;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="brand-icons">
+        <div class="header-content">
+            <h2>MB Cars</h2>
+        </div>
+        <a href="toyota.html"><img src="toyota icon.jpg" alt="Toyota" title="Toyota"></a>
+        <a href="ford.html"><img src="ford icon.jpg" alt="Ford" title="Ford"></a>
+        <a href="mer.html"><img src="mercedes icon.jpg" alt="Mercedes" title="Mercedes"></a>
+        <a href="bmw.html"><img src="bm icon.jpg" alt="BMW" title="BMW"></a>
+    </div>
+
+    <div class="container">
+       <p>تخصص هذه الصفحة في عرض أنواع مختلفة من السيارات وميزاتها. هنا ستجد معلومات عن مختلف العلامات التجارية والطرازات.</p>
+
+       
+
+       <h3>مميزات السيارات</h3>
+       <ol>
+           <li>السرعة</li>
+           <li>الأمان</li>
+           <li>الراحة</li>
+       </ol>
+
+       <iframe src="details.html" width="600" height="400" title="مثال IFrame"></iframe>
+
+       <h3>فيديو عن احدى سياراتنا</h3>
+       <iframe width="560" height="315" src="https://www.youtube.com/embed/968z6qaq93A?si=YgAvJgPUKg4SvInc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+       <br><br><br>
+
+       <marquee behavior="scroll" direction="left" scrollamount="5">
+        <img src="camry.jpg" alt="Image 1" width="300" height="200">
+        <img src="bmw m4.jpg" alt="Image 2" width="300" height="200">
+        <img src="mercedes.webp" alt="Image 3" width="300" height="200">
+        <img src="mustanggg.jpg" alt="Image 4" width="300" height="200">
+        <img src="sedan.jpg" alt="Image 4" width="300" height="200">
+    </marquee>
+
+       <h3>مواصفات بعض السيارات</h3>
+       <table>
+        
+           <tr>
+               <th>العلامة التجارية</th>
+               <th>الموديل</th>
+               <th>السعر</th>
+           </tr>
+           <tr>
+               <td>Toyota</td>
+               <td>Camry</td>
+               <td>$24,000</td>
+           </tr>
+           <tr>
+               <td>Ford</td>
+               <td>Mustang</td>
+               <td>$30,000</td>
+           </tr>
+           <tr>
+               <td>Mercedes</td>
+               <td>C-Class</td>
+               <td>$40,000</td>
+           </tr>
+       </table>
+    </div>
+
+    <footer>
+        <p><strong>البريد الإلكتروني:</strong> <a href="mailto:bdr050505@hotmail.com">bdr050505@hotmail.com</a> | 
+           <strong>رقم الجوال:</strong> <a href="tel:+966558163707">0558163707</a></p>
+        <div class="social-icons">
+            <a href="https://www.instagram.com/hlx_h_b" target="_blank">
+                <img src="insicon.jpeg" alt="Instagram">
+            </a>
+            <a href="https://www.snapchat.com/add/hlxbader" target="_blank">
+                <img src="sicon.png" alt="Snapchat">
+            </a>
+        </div>
+    </footer>
+
+</body>
+</html>
